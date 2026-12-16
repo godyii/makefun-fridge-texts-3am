@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "3:00 AM — The leftover noodles say hi. They've been thinking about you since dinner. Come downstairs, we won't tell the salad."
+ENTRY = "3:07 AM - It's the cheesecake. The salad is asleep. This is our moment; bring a fork and act casual."
 
 def main() -> None:
     out = Path("/output")
